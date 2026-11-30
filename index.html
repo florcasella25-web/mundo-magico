@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6b55a5">
+  <meta name="description" content="Mundo Mágico: aprendé jugando con Draco y sus amigos.">
+  <title>Mundo Mágico</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top"><span class="sparkle">✦</span><span>MUNDO MÁGICO</span><span class="sparkle">✦</span></header>
+  <main>
+    <section class="welcome">
+      <div class="dragon" aria-hidden="true">🐉</div>
+      <h1>¡Hola, pequeño explorador!</h1>
+      <p>Aprendé, imaginá y jugá en un mundo lleno de magia.</p>
+      <button id="startBtn">¡Vamos a jugar!</button>
+    </section>
+    <section id="worlds" class="worlds" hidden>
+      <h2>Elegí tu aventura</h2>
+      <div class="world-grid">
+        <button class="world" data-world="letters">🌳<b>Bosque de las Letras</b><small>Conocé las vocales</small></button>
+        <button class="world" data-world="syllables">🏡<b>Villa de las Sílabas</b><small>Uní sonidos y sílabas</small></button>
+        <button class="world" data-world="words">🏰<b>Castillo de las Palabras</b><small>Construí palabras</small></button>
+        <button class="world" data-world="library">📚<b>Biblioteca Encantada</b><small>Escuchá historias</small></button>
+        <button class="world" data-world="creators">🪄<b>Isla de los Creadores</b><small>Inventá aventuras</small></button>
+      </div>
+      <div id="activity" class="activity" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer>Hecho con cariño para aprender jugando 💜</footer>
+  <script src="app.js"></script>
+</body>
+</html>
